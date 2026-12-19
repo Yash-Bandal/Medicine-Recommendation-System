@@ -167,7 +167,7 @@ cd medicine-recommendation-system
 
 
 
-### Backend Setup
+### Backend Setup.
 
 ```
 cd backend
